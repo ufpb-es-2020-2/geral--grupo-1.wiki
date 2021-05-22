@@ -4,7 +4,7 @@ Propriedade da InterActiveCorp (IAC), uma empresa norte-americana de Internet e 
 ![Telas do tinder](https://miro.medium.com/max/3324/1*1HmfQhMAQL8kukiNtMZRjA.png)
 
 # Cofundador
-![](https://arc-anglerfish-eu-central-1-prod-prisa.s3.amazonaws.com/public/ZTDCKTMMFT2W47MS74ITDT3DDE.jpg)
+![](http://s2.glbimg.com/Lrb-U1fsTsgQ6crOnm2tBwUNZhI=/620x400/e.glbimg.com/og/ed/f/original/2016/04/20/gettyimages-472237734.jpg)
 Sean Rad começou sua primeira empresa de tecnologia quando iniciou os estudos na faculdade. A plataforma, chamada Orgoo, não foi um sucesso. Na época, Rad conheceu o outro co-fundador do Tinder, Justin Mateen. Em 2006, ele criou a Adly, uma plataforma que simplificou a marca de mídias sociais de celebridades. Mateen também havia começado seu próprio negócio.
 
 A Adly deu certo por alguns anos, mas Rad eventualmente cansou do ramo de celebridades e marcas. Em 2012, vendeu sua participação na empresa e ingressou na Hatch Labs, uma incubadora de aplicativos para celulares em Nova York que também tinha uma sede em Los Angeles. Lá ficou encarregado do Cardify, um app de fidelidade de cartão de varejo, mas ele e Mateen já discutiam a possibilidade de um aplicativo de paquera.
