@@ -1,5 +1,5 @@
 # Time de Desenvolvimento
-O time de desenvolvimento do tinder se encontra principalmente em Los angeles, california nos estados unidos. porém eles contam com outras sedes internacionais em londres, paris e tokyo.
+O time de desenvolvimento do tinder se encontra principalmente em Los angeles, California nos Estados Unidos. Porém, eles contam com outras sedes internacionais em Londres, Paris e Tokyo.
 ![](https://cdn.builtinla.com/sites/www.builtinla.com/files/styles/ckeditor_optimize/public/inline-images/LosAngelesPhotographer_McKenzieSmithPhotography-236.jpg) 
 ![localização](https://dev.virtualearth.net/REST/v1/Imagery/Map/CanvasLight/West%20Hollywood,%20Los%20Angeles,%20California%2090069,%20US?key=Atn679uHwJz5qBW7Qdydz8-WNiejypvCQM1WRC94l9MtNSsBeNwHcLXzUAfFPaBr&mapSize=760,350)
 
