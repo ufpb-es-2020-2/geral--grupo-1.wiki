@@ -4,8 +4,35 @@ Modelo de Negócios Canvas feito pelo site https://analistamodelosdenegocios.com
 
 
 ### Envolvidos na empresa
+O tinder é uma empresa que conta com diversos cargos dentro da área de tecnologia, tanto remotos quanto presenciais. Entre eles nós temos alguns exemplos de cargos 
+Brand Communications Manager
 
-em breve...
+Senior Software Engineer, Web
+
+Global Escalations Manager - Trust and Safety
+
+Staff Software Engineer, Backend - Trust and Safety
+
+Staff Software Engineer, Backend - Engagement
+
+Staff Software Engineer
+
+Staff Software Engineer, Backend
+
+Senior Technical Product Manager, Platform
+
+Director Product, International
+
+Senior Android Engineer
+
+Business Developement Manager - Distribution and Growth
+
+Business Development Director.
+
+# Atual CEO da empresa
+James Lanzone (nascido em 20 de janeiro de 1971) é um empresário americano e CEO do Tinder (app). Ele é o ex-presidente e CEO da CBS Interactive, uma das 10 principais propriedades da Internet que operava sites importantes, incluindo CBS All Access, CNET, GameSpot, CBS News, Metacritic, CBS Sports, 247 Sports, Scout Media, MaxPreps.com, TVGuide.com , Last.fm e muitos outros. Ele assumiu como presidente de Neil Ashe em março de 2011.
+
+![](https://www.economo.co.uk/wp-content/uploads/Jim-Lanzone-658x330.jpg)
 
 
 ### Fontes de Receita
