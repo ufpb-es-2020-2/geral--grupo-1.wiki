@@ -22,3 +22,5 @@
 * Suporte à plataforma IOS;
 * Tempo mínimo de respostas quando houver o match.
 
+![](https://www.cleveroad.com/images/article-previews/technologies-behind-tinder-app.png)
+
