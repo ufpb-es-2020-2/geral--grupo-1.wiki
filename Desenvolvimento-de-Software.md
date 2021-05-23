@@ -16,14 +16,12 @@ Mas esses relacionamentos também se estendem fora do escritório, com churrasco
 
 # Cultura
 uma pesquisa no site https://www.comparably.com nos mostra a visão dos funcionários do tinder sobre a empresa.
-
 Os funcionários do Tinder estão satisfeitos com sua remuneração total, que inclui uma combinação de pagamento, ações e patrimônio líquido e benefícios.
-
 No geral, os funcionários do Tinder estão extremamente felizes com sua equipe. 111 Os participantes avaliam a qualidade de seus colegas de trabalho com A. A maioria acredita que as reuniões são eficazes e a maioria espera interagir com seus colegas de trabalho.
-
 A maioria dos funcionários do Tinder acredita que o ambiente é positivo. A maioria dos participantes acredita que o ritmo de trabalho no Tinder é confortavelmente rápido. Cerca de 61% dos funcionários da Tinder trabalham 8 horas ou menos, enquanto 2% deles têm um dia extremamente longo - mais de 12 horas.
-
 No geral, os funcionários da Tinder estão felizes, com base em suas classificações agregadas de perspectivas futuras, percepção do cliente e entusiasmo em trabalhar.
 
-"O Tinder é uma empresa pequena em comparação com nossa base de usuários e receita, o que significa que cada pessoa pode causar um impacto desproporcional. Em meu trabalho anterior, gerenciei o site da empresa em uma equipe com 20 gerentes de produto e 10 designers. No Tinder, fui contratado como gerente de produto da web e construí o site do zero com o designer de produto sênior Brooke Hollabaugh. Houve muita abertura para novas ideias. É a natureza de uma empresa pequena, mas poderosa."  - Samantha Stevens, diretora de produtos de localização da Tinder
 ![](https://cdn.builtinla.com/sites/www.builtinla.com/files/styles/ckeditor_optimize/public/inline-images/LosAngelesPhotographer_McKenzieSmithPhotography-224.jpg)
+
+"O Tinder é uma empresa pequena em comparação com nossa base de usuários e receita, o que significa que cada pessoa pode causar um impacto desproporcional. Em meu trabalho anterior, gerenciei o site da empresa em uma equipe com 20 gerentes de produto e 10 designers. No Tinder, fui contratado como gerente de produto da web e construí o site do zero com o designer de produto sênior Brooke Hollabaugh. Houve muita abertura para novas ideias. É a natureza de uma empresa pequena, mas poderosa."  - Samantha Stevens, diretora de produtos de localização da Tinder
+
