@@ -13,7 +13,7 @@
 * Linguagem de fácil entendimento;
 * Compatibilidade com versões de browser (Google Chrome, Mozilla Firefox, etc).
 * Interface intuitiva e de fácil compreensão.
-* Segurança ao realizar a integração com as redes sociais (Facebook, Instragram, Spotify).
+* Segurança ao realizar a integração com as redes sociais (Facebook, Instagram, Spotify).
 * Segurança ao guardar os dados do usuário.
 * Suporte à plataforma Web;
 * Suporte à plataforma Android;
