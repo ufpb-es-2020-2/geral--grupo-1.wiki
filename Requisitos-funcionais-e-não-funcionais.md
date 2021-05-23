@@ -8,6 +8,8 @@
 * Match os usuários são correspondidos se ambos tiverem gostado um do outro (isso é conhecido como “match”). Pré-requisito para iniciar um bate-papo.
 * Através de um sistema de pagamento é possível acessar os planos Plus, Gold e Platinum. Para uma melhor experiência de usuário.
 
+![](https://static.thinkmobiles.com/uploads/2017/04/tinder-features.jpg)
+
 ### Requisitos não funcionais
 
 * Linguagem de fácil entendimento;
